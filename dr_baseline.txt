@@ -1,0 +1,8 @@
+﻿                  id                  | customer_name |      status      | total 
+--------------------------------------+---------------+------------------+-------
+ 37d8cf04-ccef-4e9e-8afd-6c1e4179eace | Budi          | Sedang Disiapkan | 50000
+ a4ff64e2-0b74-4907-9d74-1e43fa14d125 | Siti          | Sedang Disiapkan | 18000
+ acc96bdf-919a-43dd-a71e-0735ba5b0ad3 | Andi          | Diantar          | 45000
+ e828794b-7d38-41c2-b451-77a366e5321b | Rina          | Selesai          | 22000
+(4 rows)
+
