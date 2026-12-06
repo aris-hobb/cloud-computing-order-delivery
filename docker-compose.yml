@@ -67,6 +67,17 @@ services:
         condition: service_healthy
     ports:
       - "8080:80"
+    
+  cdn:
+    image: nginx:1.27-alpine
+    container_name: fd-cdn
+    restart: unless-stopped
+    volumes:
+      - assetdata:/data/assets:ro
+      - ./cdn/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "8081:80"
 
 volumes:
   pgdata:
+  assetdata:
